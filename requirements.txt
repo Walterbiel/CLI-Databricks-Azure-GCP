@@ -1,0 +1,20 @@
+# =============================================
+# requirements.txt
+# Dependências Python auxiliares do projeto
+# =============================================
+
+# Azure CLI — instalação via pip (alternativa ao instalador)
+azure-cli>=2.55.0
+
+# Databricks CLI — versão nova (baseada em Go, instalada via pip também)
+databricks-cli>=0.18.0
+
+# Google Cloud SDK Python client (complementar ao gcloud)
+google-cloud-storage>=2.13.0
+google-cloud-bigquery>=3.13.0
+
+# Utilitários gerais para scripts de dados
+pandas>=2.0.0
+python-dotenv>=1.0.0     # Carregar variáveis de ambiente de arquivo .env
+requests>=2.31.0          # Chamadas HTTP auxiliares
+tabulate>=0.9.0           # Formatar tabelas no terminal

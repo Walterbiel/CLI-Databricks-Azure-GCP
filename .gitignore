@@ -1,0 +1,89 @@
+# =============================================
+# .gitignore — CLI Azure, Databricks e GCP
+# =============================================
+
+# -----------------------------------------------
+# Credenciais e segredos — NUNCA versionar
+# -----------------------------------------------
+.env
+.env.*
+*.env
+secrets.sh
+credentials.json
+service_account*.json
+*_key.json
+*.pem
+*.p12
+*.pfx
+
+# -----------------------------------------------
+# Arquivos de configuração local das CLIs
+# (são gerados automaticamente no seu computador)
+# -----------------------------------------------
+.azure/
+.databrickscfg
+.config/gcloud/
+application_default_credentials.json
+
+# -----------------------------------------------
+# Python
+# -----------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# -----------------------------------------------
+# Jupyter Notebooks — checkpoints
+# -----------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -----------------------------------------------
+# Logs e saídas temporárias
+# -----------------------------------------------
+*.log
+*.tmp
+*.temp
+output/
+outputs/
+logs/
+
+# -----------------------------------------------
+# Sistema Operacional
+# -----------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# -----------------------------------------------
+# Editores de código
+# -----------------------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -----------------------------------------------
+# Dados locais de teste
+# (não versionar arquivos de dados reais)
+# -----------------------------------------------
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.json
+!exemplos/*.json
+!docs/*.json
